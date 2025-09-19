@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Cena | Descrição da Ação | Personagens | Cenário | Diálogo
 -- | -- | -- | -- | --
 1 - 4 | Peixe 1 | Peixe 1 | Mar | —
@@ -45,7 +43,3 @@ Cena | Descrição da Ação | Personagens | Cenário | Diálogo
 43 | Peixe 1 | Peixe 1 | Mar | —
 44 | Peixe 1 | Peixe 1 | Mar | —
 45 | Peixe 1 | Peixe 1 | Mar | —
-
-</body></html><!--EndFragment-->
-</body>
-</html>
