@@ -1,45 +1,41 @@
 
 Cena | Descrição da Ação | Personagens | Cenário | Diálogo
 -- | -- | -- | -- | --
-1 - 4 | Peixe 1 | Peixe 1 | Mar | —
-5 | Peixe 1 | Peixe 1 | Mar | —
-6 | Peixe 1 | Peixe 1 | Mar | —
-7 | Peixe 1 | Peixe 1 | Mar | —
-8 | Peixe 1 | Peixe 1 | Mar | —
-9 | Peixe 1 | Peixe 1 | Mar | —
-10 | Peixe 1 | Peixe 1 | Mar | —
-11 | Peixe 1 | Peixe 1 | Mar | —
-12 | Peixe 1 | Peixe 1 | Mar | —
-13 | Peixe 1 | Peixe 1 | Mar | —
-14 | Peixe 1 | Peixe 1 | Mar | —
-15 | Peixe 1 | Peixe 1 | Mar | —
-16 | Peixe 1 | Peixe 1 | Mar | —
-17 | Peixe 1 | Peixe 1 | Mar | —
-18 | Peixe 1 | Peixe 1 | Mar | —
-19 | Peixe 1 | Peixe 1 | Mar | —
-20 | Peixe 1 | Peixe 1 | Mar | —
-21 | Peixe 1 | Peixe 1 | Mar | —
-22 | Peixe 1 | Peixe 1 | Mar | —
-23 | Peixe 1 | Peixe 1 | Mar | —
-24 | Peixe 1 | Peixe 1 | Mar | —
-25 | Peixe 1 | Peixe 1 | Mar | —
-26 | Peixe 1 | Peixe 1 | Mar | —
-27 | Peixe 1 | Peixe 1 | Mar | —
-28 | Peixe 1 | Peixe 1 | Mar | —
-29 | Peixe 1 | Peixe 1 | Mar | —
-30 | Peixe 1 | Peixe 1 | Mar | —
-31 | Peixe 1 | Peixe 1 | Mar | —
-32 | Peixe 1 | Peixe 1 | Mar | —
-33 | Peixe 1 | Peixe 1 | Mar | —
-34 | Peixe 1 | Peixe 1 | Mar | —
-35 | Peixe 1 | Peixe 1 | Mar | —
-36 | Peixe 1 | Peixe 1 | Mar | —
-37 | Peixe 1 | Peixe 1 | Mar | —
-38 | Peixe 1 | Peixe 1 | Mar | —
-39 | Peixe 1 | Peixe 1 | Mar | —
-40 | Peixe 1 | Peixe 1 | Mar | —
-41 | Peixe 1 | Peixe 1 | Mar | —
-42 | Peixe 1 | Peixe 1 | Mar | —
-43 | Peixe 1 | Peixe 1 | Mar | —
-44 | Peixe 1 | Peixe 1 | Mar | —
-45 | Peixe 1 | Peixe 1 | Mar | —
+1 - 4 | Peixe 1 se aproxima da tela | Peixe 1 | Mar | —
+5 | Peixe 1 está com fome | Peixe 1 | Mar | "Que fome..."
+6 | Peixe 1 acha comida | Peixe 1 | Mar | "comida..."
+7 | Peixe 1 quer comer o lixo caindo | Peixe 1 | Mar | —
+8 | Peixe 1 pensa | Peixe 1 | Mar | "meu deus.. ta chovendo comida"
+9 | Peixe 1 quase come o lixo| Peixe 1 | Mar | —
+10 | Peixe 2 grita e avisa o peixe 1| Peixe 1, Peixe 2 | Mar | Peixe 2: "Para!"
+11 | Peixe 1 confuso | Peixe 1, Peixe 2 | Mar | "???"
+12 | Peixe 2 avisa que a comida é lixo | Peixe 1, Peixe 2 | Mar | Peixe 2:"Isso é lixo"
+13 | Peixe 2 conta história | Peixe 2 | Mar | "vou contar uma história..."
+14 | flashback | — | — | —
+15 | Peixe pai está com fome | Peixe pai, Peixe 2 | Mar passado | Pai: "Que fome..."
+16 | Peixe pai come o lixo | Peixe pai, Peixe 2 | Mar passado | —
+17 | Peixe pai closeup | Peixe pai | Mar passado | —
+18 | Peixe pai morre | Peixe pai | Mar passado | —
+19 | fim flashback | — | — | —
+20 | Peixe 1 olha para peixe 2 | Peixe 1, Peixe 2 | Mar | —
+21 | Peixe 1 fala | Peixe 1 | Mar | "como tá chovendo..."
+22 | Peixe 1 fala | Peixe 1 | Mar | "se a gente ta no mar?"
+23 | Peixe 1 olha para peixe 2 | Peixe 1, Peixe 2 | Mar | —
+24 | Peixe 2 closeup | Peixe 2 | Mar | —
+25 | Peixe 1 closeup | Peixe 1 | Mar | —
+26 | Peixe 2 come lixo | Peixe 1, Peixe 2 | Mar | —
+27 | Peixe 2 morre | Peixe 1, Peixe 2 | Mar | —
+28 | Peixe 1 assiste horrorizado sabendo que a culpa foi sua | Peixe 1 | Mar | —
+29 | Peixe 1 chora | Peixe 1 | Mar | —
+30 | Peixe 1 tem uma ideia| Peixe 1 | Mar | "!"
+31 | Um tempo depois | — | — | —
+32 | Peixe 1 conversa com tubarão | Peixe 1, tubarão | Mar | —
+33 | tubarão concorda com Peixe 1 | Peixe 1, tubarão | Mar | —
+34 | Humano joga lixo no mar e tubarão corre atrás| tubarão, humano | acima do mar | —
+35 | Humano foge | tubarão, humano | acima do mar | humano grita
+36- 39 | Peixe 1 vê o lixo sumindo enquanto mais peixes aparecem | Peixe 1, Peixe 3 | Mar | —
+40 | Tubarões vão atrás de um humano | Tubarões, Humano | Acima do mar | —
+41-42 | Peixe 1 e outros veem o lixo sumindo completamente do mar | Peixe 1 e outros | Mar | —
+43 | Todo o lixo some e todos comemoram | Peixe 1 | Mar | —
+44 | Peixe 1 lembra de seu amigo | Peixe 1 | Mar | "Pra sempre vou lembrar de você..."
+45 | Peixe 2 closeup | Peixe 2 | Mar | Peixe 1:"Amigo..."
