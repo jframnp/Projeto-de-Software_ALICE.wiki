@@ -1,13 +1,8 @@
 # Planejamento de Implementação
 
-## Recursos utilizados no Alice
-- **Objetos:** Menino, Dragão, Árvores, Rio, Ponte.
-- **Métodos:** Andar, Falar, Construir ponte, Celebrar.
-- **Cenários:** Floresta, Rio, Casa do Dragão.
-
-## Estratégia
-1. Criar os personagens e cenários no Alice.
-2. Definir os métodos de movimento (andar, voar, gesticular).
-3. Organizar os diálogos de acordo com o storyboard.
-4. Implementar ações concorrentes, como o menino andando enquanto o dragão fala.
-5. Testar a animação para garantir fluidez e coerência.
+| Semana | Atividade | Responsável |
+| :--- | :--- | :--- |
+| 1 | **Definição do Tema e Criação do Storyboard:** Estruturar a narrativa, descrever cenas, diálogos e criar as ilustrações conceituais. | Ambos (João e Enzo) |
+| 2 | **Modelagem UML e Planejamento:** Criar os diagramas UML (Classes, Sequência) e documentar na Wiki o planejamento da implementação da animação. | Ambos (João e Enzo) |
+| 3 | **Desenvolvimento no Alice:** Implementar a animação no Alice, aplicando os conceitos de POO (Herança, Polimorfismo, etc.). | Ambos (João e Enzo) |
+| 4 | **Finalização e Entrega:** Gravar o vídeo de apresentação explicando os conceitos, finalizar a documentação na Wiki e fazer a entrega final do projeto. | Ambos (João e Enzo) |
