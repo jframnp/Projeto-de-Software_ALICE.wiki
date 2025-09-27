@@ -16,5 +16,5 @@ O vídeo abaixo contém a animação completa e a apresentação detalhada do pr
 
 Imagens da animação final sendo executada na plataforma Alice.
 
-![Print da Cena 1](URL_DA_SUA_IMAGEM_1)
-![Print da Cena 2](URL_DA_SUA_IMAGEM_2)
+<img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/79ac210b-eaac-4de6-9314-ee0cde224926" />
+
