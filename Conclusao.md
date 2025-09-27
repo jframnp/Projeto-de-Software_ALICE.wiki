@@ -9,10 +9,6 @@ Durante o desenvolvimento deste projeto, aprendemos:
 
 # Referências
 
-Esta seção documenta as fontes de conhecimento, ferramentas e recursos utilizados durante o desenvolvimento e a documentação do projeto "O Amigo do Mar".
-
----
-
 ### **Ferramentas de Design e Modelagem**
 
 * **Figma:**
