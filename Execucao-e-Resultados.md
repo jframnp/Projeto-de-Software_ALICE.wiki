@@ -12,7 +12,7 @@ https://youtu.be/iIDBIKDsQLk
 
 ---
 
-## Prints da Execução
+## Execução Final
 
 Imagens da animação final sendo executada na plataforma Alice.
 
