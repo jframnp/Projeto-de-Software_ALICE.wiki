@@ -13,12 +13,6 @@ Esta seção documenta as fontes de conhecimento, ferramentas e recursos utiliza
 
 ---
 
-### **Conceitos e Metodologia**
-
-* **Engenharia de Software e Análise Orientada a Objetos:** Os conceitos de Encapsulamento, Herança, Polimorfismo, Modularização, Concorrência e Persistência foram aplicados com base nos princípios fundamentais da Programação Orientada a Objetos (POO). A análise para a criação dos diagramas UML seguiu metodologias padrão de análise de sistemas.
-
----
-
 ### **Ferramentas de Design e Modelagem**
 
 * **Figma:**
