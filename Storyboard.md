@@ -1,4 +1,10 @@
 
+*![WhatsApp Image 2025-09-26 at 21 11 04 (2)](https://github.com/user-attachments/assets/81723fcf-583b-41a3-9337-1d5e297383fb)
+
+*![WhatsApp Image 2025-09-26 at 21 11 04 (1)](https://github.com/user-attachments/assets/69cc6b06-8aee-4d81-872d-945eadcb4dfa)
+
+*![WhatsApp Image 2025-09-26 at 21 11 04](https://github.com/user-attachments/assets/11dd50f5-4c65-4916-ad2f-1f6e503b64e3)
+
 Cena | Descrição da Ação | Personagens | Cenário | Diálogo
 -- | -- | -- | -- | --
 1 - 4 | Peixe 1 se aproxima da tela | Peixe 1 | Mar | —
