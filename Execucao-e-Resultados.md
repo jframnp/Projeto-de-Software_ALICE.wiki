@@ -14,7 +14,7 @@ https://youtu.be/iIDBIKDsQLk
 
 ## Execução Final
 
-Imagens da animação final sendo executada na plataforma Alice.
+video da animação final sendo executada na plataforma Alice.
 
 https://youtu.be/h6aN8YlrHYk
 
